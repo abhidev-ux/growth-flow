@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@layer base {
+  html {
+    @apply dark;
+  }
+  body {
+    @apply bg-[#0a0c10] text-[#e8eaf0];
+  }
+}
+
+@keyframes pulse-badge {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.pulse-badge {
+  animation: pulse-badge 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
